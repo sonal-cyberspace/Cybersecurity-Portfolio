@@ -51,6 +51,11 @@ Built a log pipeline and detection content from the sensor to the SIEM, then mad
 - Shipped Ubuntu auth, Apache and Suricata logs to Sumo Logic, and wrote and debugged custom Suricata rules.
 - Converted Sigma detection rules for Splunk, Elasticsearch, OpenSearch and Sumo Logic.
 
+# Client Enrollment & Remote Forensic Collection using Velociraptor
+- Install the Velociraptor Server on Ubuntu
+- Enroll a Linux Client
+- Perform Forensic Collection from the Enrolled Client
+  
 # PowerShell Based Tools
 - Selected PrivescCheck which is an open-source Power Shell based tool used for Windows penetration
 testing and security assessments. The main purpose of this tool is to identify potential privilege escalation
