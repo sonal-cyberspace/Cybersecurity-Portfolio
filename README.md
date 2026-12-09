@@ -51,19 +51,28 @@ Built a log pipeline and detection content from the sensor to the SIEM, then mad
 - Shipped Ubuntu auth, Apache and Suricata logs to Sumo Logic, and wrote and debugged custom Suricata rules.
 - Converted Sigma detection rules for Splunk, Elasticsearch, OpenSearch and Sumo Logic.
 
-# # More Labs
+# More Labs
 -OSINT Investigations
 Built an Ubuntu OSINT workstation and ran domain, certificate, username and geolocation investigations with SHA-256 evidence integrity, using Shodan, Censys, SpiderFoot and Maltego. Analyzed a BEC payroll-diversion email and led the social-media investigations in a group project.
+
 - Penetration Testing
 Exploited vsftpd/ProFTPD on Metasploitable 2 with Metasploit, cracked hashes with John the Ripper and Hashcat, brute-forced DVWA with Burp Suite Intruder, and captured WPA handshakes with wifite.
+
 - Malware Detection with YARA
 Wrote YARA rules, including UTF-16LE wide strings, to detect Sysinternals binaries and validated them with Thor Lite.
 - Capital One Breach Analysis
+- 
 Mapped the SSRF → IMDSv1 → IAM → S3 attack chain to the MITRE ATT&CK Cloud matrix and recommended controls.
+
 - Incident Response & Risk Management
 Wrote a ransomware and extortion IR report using NIST SP 800-61, covering containment, a no-pay decision and breach notification under PIPEDA, GDPR and PCI DSS. Applied NIST SP 800-30, OWASP Risk Rating and MITRE TARA, and analyzed the Equifax breach against CIS Controls.
+
 -Security Vendor Evaluation
 Built a weighted, stakeholder-based scoring model in Excel to compare URL filtering and SWG vendors and justify a recommendation.
+
+- Proposed Secure Wireless LAN Design for Wealth Management Comapny
+Main Objective to provide secure, reliable and efficient wireless connectivity for the company headquarters and five branch offices.
+Proposed Solution include 15 Production Access Points, Centralized Management, Strong Authentication and Network Segmentation to protect Corporate Resources.
 
 # # Professional Experience
 - Security Dispatch Officer
