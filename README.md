@@ -51,6 +51,14 @@ Built a log pipeline and detection content from the sensor to the SIEM, then mad
 - Shipped Ubuntu auth, Apache and Suricata logs to Sumo Logic, and wrote and debugged custom Suricata rules.
 - Converted Sigma detection rules for Splunk, Elasticsearch, OpenSearch and Sumo Logic.
 
+# PowerShell Based Tools
+- Selected PrivescCheck which is an open-source Power Shell based tool used for Windows penetration
+testing and security assessments. The main purpose of this tool is to identify potential privilege escalation
+vulnerabilities and security misconfigurations within Windows operating systems.Understand
+how weaknesses in Windows services, user permissions and system configurations could affect the
+security of an operating system.
+- It provides automated security checks, which can save time compared to performing every assessment manually.
+
 # More Labs
 -OSINT Investigations
 Built an Ubuntu OSINT workstation and ran domain, certificate, username and geolocation investigations with SHA-256 evidence integrity, using Shodan, Censys, SpiderFoot and Maltego. Analyzed a BEC payroll-diversion email and led the social-media investigations in a group project.
