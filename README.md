@@ -5,12 +5,12 @@
 I am a postgraduate Cybersecurity student at George Brown College with a Bachelor’s degree in Computer Science. I am passionate about cybersecurity, threat detection, vulnerability assessment and security operations.
  My career goal is to become a SOC Analyst and contribute to protecting organizations from cybersecurity threats.
 
-# # Education
+# Education
 
 - Postgraduate Diploma in Cybersecurity – George Brown College, Toronto
 - Bachelor’s Degree in Computer Science
 
- # # Technical Skills
+ # Technical Skills
 
 - SIEM and Log Analysis: Splunk, Wazuh, Sumo Logic
 - Vulnerability Assessment: Nuclei, Nessus
@@ -18,35 +18,35 @@ I am a postgraduate Cybersecurity student at George Brown College with a Bachelo
 - Operating Systems: Windows, Ubuntu, Kali Linux
 - Virtualization: VMware Workstation, VirtualBox
 
-# # Programming: C++,Java, PHP
+# Programming: C++,Java, PHP
 
-# # Cybersecurity Projects
+#  Cybersecurity Projects
 
 - Network Environment Setup and Vulnerability Assessment
 -  Configured a virtual cybersecurity lab environment.
 - Conducted vulnerability assessments using Nuclei.
 - Analyzed security findings and developed remediation recommendations.
 - OSSEC host-based security assessment planned.
-# # Wazuh Security Monitoring
+#  Wazuh Security Monitoring
 - Configured Wazuh server and agent.
 - Monitored system activities and security alerts.
 
-# # Splunk Security Analysis (BotSv3)
+#  Splunk Security Analysis (BotSv3)
 Investigated a multi-stage incident across AWS, Windows and Linux logs in Splunk and rebuilt it as a full incident timeline.
 - Performed log analysis using SPL.
 - Practiced security event investigation and threat detection.
   
-# # Adversary Emulation with MITRE Caldera- George Brown Polytechnic · Group Project
+#  Adversary Emulation with MITRE Caldera- George Brown Polytechnic · Group Project
 -  an emulated intrusion against Windows and Linux targets on an isolated Proxmox network and reported it like a real engagement.
 - Deployed a Caldera server and Sandcat agents and executed ATT&CK techniques covering discovery and persistence.
 - Documented findings in a Mandiant-style report with mitigations for each technique.
 
-# # Enterprise Network Security (Cisco CML) -George Brown Polytechnic · Security Lab
+#  Enterprise Network Security (Cisco CML) -George Brown Polytechnic · Security Lab
 Built and secured a multi-site enterprise network in Cisco Modeling Labs using Cisco ASA, Ipsec VPN,OSPF, ACLs, Radius/AAA, Wireshark,RHEL
 - Connected sites with Cisco ASA IPsec site-to-site VPNs (ESP/AH), OSPF routing and ACLs.
 - Configured ASA NAT/PAT and security zones, RADIUS/AAA, and SSH key authentication on RHEL, verified in Wireshark.
 
-# # SIEM & IDS Engineering
+#  SIEM & IDS Engineering
 Built a log pipeline and detection content from the sensor to the SIEM, then made the rules portable across platforms.
 - Shipped Ubuntu auth, Apache and Suricata logs to Sumo Logic, and wrote and debugged custom Suricata rules.
 - Converted Sigma detection rules for Splunk, Elasticsearch, OpenSearch and Sumo Logic.
@@ -74,7 +74,8 @@ Built a weighted, stakeholder-based scoring model in Excel to compare URL filter
 Main Objective to provide secure, reliable and efficient wireless connectivity for the company headquarters and five branch offices.
 Proposed Solution include 15 Production Access Points, Centralized Management, Strong Authentication and Network Segmentation to protect Corporate Resources.
 
-# # Professional Experience
+#  Professional Experience
+- Assistant Professor- SUS College of Engineering & Technology - India
 - Security Dispatch Officer
 - Access Administrator
 
