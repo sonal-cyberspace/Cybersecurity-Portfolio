@@ -31,9 +31,39 @@ I am a postgraduate Cybersecurity student at George Brown College with a Bachelo
 - Configured Wazuh server and agent.
 - Monitored system activities and security alerts.
 
-# # Splunk Security Analysis
+# # Splunk Security Analysis (BotSv3)
+Investigated a multi-stage incident across AWS, Windows and Linux logs in Splunk and rebuilt it as a full incident timeline.
 - Performed log analysis using SPL.
 - Practiced security event investigation and threat detection.
+  
+# # Adversary Emulation with MITRE Caldera- George Brown Polytechnic · Group Project
+-  an emulated intrusion against Windows and Linux targets on an isolated Proxmox network and reported it like a real engagement.
+- Deployed a Caldera server and Sandcat agents and executed ATT&CK techniques covering discovery and persistence.
+- Documented findings in a Mandiant-style report with mitigations for each technique.
+
+# # Enterprise Network Security (Cisco CML) -George Brown Polytechnic · Security Lab
+Built and secured a multi-site enterprise network in Cisco Modeling Labs using Cisco ASA, Ipsec VPN,OSPF, ACLs, Radius/AAA, Wireshark,RHEL
+- Connected sites with Cisco ASA IPsec site-to-site VPNs (ESP/AH), OSPF routing and ACLs.
+- Configured ASA NAT/PAT and security zones, RADIUS/AAA, and SSH key authentication on RHEL, verified in Wireshark.
+
+# # SIEM & IDS Engineering
+Built a log pipeline and detection content from the sensor to the SIEM, then made the rules portable across platforms.
+- Shipped Ubuntu auth, Apache and Suricata logs to Sumo Logic, and wrote and debugged custom Suricata rules.
+- Converted Sigma detection rules for Splunk, Elasticsearch, OpenSearch and Sumo Logic.
+
+# # More Labs
+-OSINT Investigations
+Built an Ubuntu OSINT workstation and ran domain, certificate, username and geolocation investigations with SHA-256 evidence integrity, using Shodan, Censys, SpiderFoot and Maltego. Analyzed a BEC payroll-diversion email and led the social-media investigations in a group project.
+- Penetration Testing
+Exploited vsftpd/ProFTPD on Metasploitable 2 with Metasploit, cracked hashes with John the Ripper and Hashcat, brute-forced DVWA with Burp Suite Intruder, and captured WPA handshakes with wifite.
+- Malware Detection with YARA
+Wrote YARA rules, including UTF-16LE wide strings, to detect Sysinternals binaries and validated them with Thor Lite.
+- Capital One Breach Analysis
+Mapped the SSRF → IMDSv1 → IAM → S3 attack chain to the MITRE ATT&CK Cloud matrix and recommended controls.
+- Incident Response & Risk Management
+Wrote a ransomware and extortion IR report using NIST SP 800-61, covering containment, a no-pay decision and breach notification under PIPEDA, GDPR and PCI DSS. Applied NIST SP 800-30, OWASP Risk Rating and MITRE TARA, and analyzed the Equifax breach against CIS Controls.
+-Security Vendor Evaluation
+Built a weighted, stakeholder-based scoring model in Excel to compare URL filtering and SWG vendors and justify a recommendation.
 
 # # Professional Experience
 - Security Dispatch Officer
