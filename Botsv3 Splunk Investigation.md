@@ -1,4 +1,4 @@
-# #Part A: Set up lab
+# Part A: Set up lab
 Step 1: Install Splunk Enterprise
 
 I have choose Linux installation Package
@@ -13,7 +13,7 @@ Step 4: Restart Splunk and verify
 
 Restart Splunk again:
 
-# #Part B: The five tasks
+# Part B: The five tasks
  Demo 1, the tstats search
 | tstats count WHERE index=botsv3 BY sourcetype
 | sort - count
