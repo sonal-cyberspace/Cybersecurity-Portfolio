@@ -104,7 +104,7 @@ The design uses static routing, OSPF over routed IPsec tunnels, ASA security zon
 - Developed curriculum, lesson plans, assessments, and technical documentation aligned with academic and industry standards
 - Conducted labs and practical sessions reinforcing real-world computing and security concepts
 
-# Security Dispatch Officer - Trillium Health Partners
+# Security Dispatch Officer - Trillium Health Partners - Mississauga
 - Monitored and responded to security incidents in a high-risk healthcare environment
 - Maintained accurate incident reports and security logs
 - Communicated security protocols clearly to staff and stakeholders
@@ -118,7 +118,7 @@ The design uses static routing, OSPF over routed IPsec tunnels, ASA security zon
 -	Coordinated with Hospital Department and Security Personnel to address Access related requests.
 - Performed Daily Administrative Duties while maintaining Professionalism, Accuracy and Confidentiality.
 
-# Amazon Learning Ambassador
+# Amazon Learning Ambassador - Amazon Fulfillment - Brampton
 - Trained new Associates on operational procedures, safe work practices and quality standards.
 - Adapted communication to individual learning needs and supported effective teamwork.
 
