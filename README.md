@@ -86,6 +86,9 @@ Built a weighted, stakeholder-based scoring model in Excel to compare URL filter
 - Proposed Secure Wireless LAN Design for Wealth Management Comapny
 Main Objective to provide secure, reliable and efficient wireless connectivity for the company headquarters and five branch offices.
 Proposed Solution include 15 Production Access Points, Centralized Management, Strong Authentication and Network Segmentation to protect Corporate Resources.
+- Project using CML( Cisco Modelling Lab)
+This project implements a routed enterprise topology connecting HQ, two branch offices, a partner network, an HQ workgroup, and a server block.
+The design uses static routing, OSPF over routed IPsec tunnels, ASA security zones, NAT policies, and access-control rules.
 
 #  Professional Experience
 - Assistant Professor- SUS College of Engineering & Technology - India
