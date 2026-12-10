@@ -90,6 +90,14 @@ Proposed Solution include 15 Production Access Points, Centralized Management, S
 This project implements a routed enterprise topology connecting HQ, two branch offices, a partner network, an HQ workgroup, and a server block.
 The design uses static routing, OSPF over routed IPsec tunnels, ASA security zones, NAT policies, and access-control rules.
 
+# CERTIFICATES 
+- Complete Certification of Splunk Core Certified User
+- Certified in Foundation of Threat Hunting by Purple Academy.
+- Certified in Operationalizing MITRE ATT&CK for SOCs by Purple Academy
+- Fundamental of Self Paced-Sumo Logic Certificate, Valid Jan. 21, 2026 to Jan. 21, 2028, Certificate No: jzyqanfai7kt
+- Query Language Basics Self-Paced-Sumo Logic Certificate, Valid: Jan. 27, 2026 to Jan. 27, 2027 Certificate No: us7qjdvcbmei
+
+
 #  Professional Experience
 - Assistant Professor- SUS College of Engineering & Technology - India
 - Security Dispatch Officer
