@@ -99,38 +99,36 @@ The design uses static routing, OSPF over routed IPsec tunnels, ASA security zon
 
 
 #  Professional Experience
-- Assistant Professor- SUS College of Engineering & Technology - India
-•	Delivered undergraduate-level courses in Computer Science, including programming, operating systems, networking, and database concepts
-•	Developed curriculum, lesson plans, assessments, and technical documentation aligned with academic and industry standards
-•	Conducted labs and practical sessions reinforcing real-world computing and security concepts
+# Assistant Professor- SUS College of Engineering & Technology - India
+- Delivered undergraduate-level courses in Computer Science, including programming, operating systems, networking, and database concepts
+- Developed curriculum, lesson plans, assessments, and technical documentation aligned with academic and industry standards
+- Conducted labs and practical sessions reinforcing real-world computing and security concepts
 
-- Security Dispatch Officer - Trillium Health Partners
-•	Monitored and responded to security incidents in a high-risk healthcare environment
-•	Maintained accurate incident reports and security logs
-•	Communicated security protocols clearly to staff and stakeholders
-•	Supported enforcement of organizational security policies and procedures
-•	Worked in compliance-driven environments requiring confidentiality and accuracy.
+# Security Dispatch Officer - Trillium Health Partners
+- Monitored and responded to security incidents in a high-risk healthcare environment
+- Maintained accurate incident reports and security logs
+- Communicated security protocols clearly to staff and stakeholders
+- Supported enforcement of organizational security policies and procedures
+- Worked in compliance-driven environments requiring confidentiality and accuracy.
 
-- Access Administrator - Trillium Health Partners- Mississauga 
-•	Created and issued staff identification badges and managed access Permission using Genetec.
-•	Managed Daily Email Communications through Microsoft Outlook and Microsoft 365 Sharepoint.
-•	Maintained Accurate staff Access records and Administrative Documentation.
-•	Coordinated with Hospital Department and Security Personnel to address Access related requests.
-•	Performed Daily Administrative Duties while maintaining Professionalism, Accuracy and Confidentiality.
+# Access Administrator - Trillium Health Partners- Mississauga 
+- Created and issued staff identification badges and managed access Permission using Genetec.
+- Managed Daily Email Communications through Microsoft Outlook and Microsoft 365 Sharepoint.
+- Maintained Accurate staff Access records and Administrative Documentation.
+-	Coordinated with Hospital Department and Security Personnel to address Access related requests.
+- Performed Daily Administrative Duties while maintaining Professionalism, Accuracy and Confidentiality.
 
 # Amazon Learning Ambassador
-•	Trained new Associates on operational procedures, safe work practices and quality standards.
-•	Adapted communication to individual learning needs and supported effective teamwork.
+- Trained new Associates on operational procedures, safe work practices and quality standards.
+- Adapted communication to individual learning needs and supported effective teamwork.
 
-# # Career Interests
+#  Career Interests
 - Security Operations Center (SOC)
 - Threat Detection and Analysis
 - Incident Response
 - Vulnerability Management
 
-# # Contact
-
-
+#  Contact
 
 **Location:** Greater Toronto Area, Ontario, Canada
 
