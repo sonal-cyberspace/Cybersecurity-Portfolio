@@ -8,7 +8,7 @@ I am a postgraduate Cybersecurity student at George Brown College with a Bachelo
 # Education
 
 - Postgraduate Diploma in Cybersecurity – George Brown College, Toronto
-- Bachelor’s Degree in Computer Science
+- Bachelor’s Degree in Computer Science & Engineering
 
  # Technical Skills
 
