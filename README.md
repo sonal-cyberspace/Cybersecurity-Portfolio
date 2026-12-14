@@ -27,6 +27,7 @@ I am a postgraduate Cybersecurity student at George Brown College with a Bachelo
 - Conducted vulnerability assessments using Nuclei.
 - Analyzed security findings and developed remediation recommendations.
 - OSSEC host-based security assessment planned.
+
 #  Wazuh Security Monitoring
 - Configured Wazuh server and agent.
 - Monitored system activities and security alerts.
@@ -73,12 +74,9 @@ Exploited vsftpd/ProFTPD on Metasploitable 2 with Metasploit, cracked hashes wit
 
 - Malware Detection with YARA
 Wrote YARA rules, including UTF-16LE wide strings, to detect Sysinternals binaries and validated them with Thor Lite.
-- Capital One Breach Analysis
+- Capital One Breach Analysis - Mapped the SSRF → IMDSv1 → IAM → S3 attack chain to the MITRE ATT&CK Cloud matrix and recommended controls.
 
-Mapped the SSRF → IMDSv1 → IAM → S3 attack chain to the MITRE ATT&CK Cloud matrix and recommended controls.
-
-- Incident Response & Risk Management
-Wrote a ransomware and extortion IR report using NIST SP 800-61, covering containment, a no-pay decision and breach notification under PIPEDA, GDPR and PCI DSS. Applied NIST SP 800-30, OWASP Risk Rating and MITRE TARA, and analyzed the Equifax breach against CIS Controls.
+- Incident Response & Risk Management - Wrote a ransomware and extortion IR report using NIST SP 800-61, covering containment, a no-pay decision and breach notification under PIPEDA, GDPR and PCI DSS. Applied NIST SP 800-30, OWASP Risk Rating and MITRE TARA, and analyzed the Equifax breach against CIS Controls.
 
 -Security Vendor Evaluation
 Built a weighted, stakeholder-based scoring model in Excel to compare URL filtering and SWG vendors and justify a recommendation.
