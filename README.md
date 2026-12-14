@@ -91,6 +91,10 @@ Proposed Solution include 15 Production Access Points, Centralized Management, S
 This project implements a routed enterprise topology connecting HQ, two branch offices, a partner network, an HQ workgroup, and a server block.
 The design uses static routing, OSPF over routed IPsec tunnels, ASA security zones, NAT policies, and access-control rules.
 
+- Explore real-world OSINT techniques, practice using tools, and present findings
+  Video Resource: OSINT Course on YouTube
+  Link: https://youtu.be/qwA6MmbeGNo?si=lDsRsPiTYeZPjWkP
+  
 # CERTIFICATES 
 - Complete Certification of Splunk Core Certified User
 - Certified in Foundation of Threat Hunting by Purple Academy.
