@@ -1,0 +1,322 @@
+
+& Group Member 1
+& Search Operators, Reverse Image Searching, and Metadata
+Cases: 1, 2, 3 and 4
+Environment: Windows 10 on VMware Workstation
+Video: 0:00 to 1:35:34
+
+& Case 1 – Using Google Search Operators to Find Publicly Available Documents
+
+Technique/Tools: Google advanced search operators
+Objective: Use advanced Google search operators to narrow down searches in order to find useful/wanted public documents.
+
+Step 1 – Constructing the Search Query
+To limit my search results and get more targeted results for cybersecurity documents, I formed the following search using four Google search operators: 
+
+site:cyber.gc.cafiletype:pdf "cyber security" -training
+
+I used a total of four Google search operators in the search query to make the search results more specific and locate cybersecurity documents. Here is what each one does:
+•	site:cyber.gc.ca: This search operator ensures that only search results from the Canadian Centre for Cyber Security website are obtained.
+•	filetype:pdf: This search operator restricts the search results to PDF files, enabling me to obtain downloadable documents instead of regular web pages.
+•	"cyber security": This search operator enables me to search for the exact phrase "cyber security" instead of searching for each word individually.
+•	-training: This search operator helps me exclude search results containing the word "training."
+
+Combining all the four search operators in one search query helped me locate relevant cybersecurity documents more effectively than using a regular Google search.
+
+
+Step 2 – Executing the Search Query 
+I opened Google and entered: site:cyber.gc.cafiletype:pdf "cyber security" -training 
+
+ Findings: My search was successful as I managed to limit my results and find several PDF documents on cybersecurity from the website of the Canadian Centre for Cyber Security.
+
+& Case 2 – Finding Websites with a Specific Image Using Google Lens
+
+Technique/Tool: Google reverse image searching/Google Lens
+Objective: Use reverse image search to find websites that contain the exact image match.
+
+Step 1 – Selecting an Image
+In order to perform a reverse image search, you must have an image to put into the reverse search engine. Since I do not have an image I can use, I will use a picture of Niagara Falls that I found off ofhttps://unsplash.com. 
+
+The image I will be using:
+https://unsplash.com/photos/waterfalls-in-landscape-photography-Gcc3c6MfSM0
+
+Step 2 – Input the Image in Google Lens
+In Google I clicked the camera icon in the search bar and then clicked “upload a file” and put my downloaded image in, however you can also search with image link.
+
+ Here, Google is showing me similar results to the image which I put into Google Lens.
+
+ Step 3 – Find Websites with Exact Matches
+In order to show websites with exact matches to the image I used, I clicked the “Exact matches” tab at the top. After scrolling down I was even able to find the exact website I found the image from.
+ 
+Findings: The reverse image search was effective as I was able to find several websites that had made use of the same image of Niagara Falls. In addition, using the “Exact matches” functionality of Google Lens, I was also able to locate where I originally got the image from.
+
+Case 3 – Extracting Image Metadata
+
+Technique/Tool: Windows File Properties
+Objective: Extract metadata from an image such as the camera model, date taken, image dimensions and camera settings.
+
+Step 1 – Selecting an Image and Downloading it
+In order to show how to extract image metadata, I chose to download an image of New York City from https://pixelpeeper.com. 
+
+Here is the picture and its link:
+https://pixelpeeper.com/app/01hqb8gcfrf71s0bzared220xc
+
+ After finding this image, I saved it so that the metadata can be examined from Windows file properties.
+
+Step 2 – Extracting Image Metadata
+Now I went to my files and went to the downloads folder and right clicked the image and clicked properties
+
+After going to the images properties, I clicked on the details tab and I was able to view the metadata from the downloaded image.
+
+Findings: From the metadata, I found that the image was taken on September 10, 2016, at 6:31 PM using a Sony ILCE-7M2 camera. I was also able to find the dimensions of the image, which is 1200 × 800, the resolution which is 240 dpi, as well as some of the camera settings used.
+
+& Case 4 – Removing Image Metadata
+
+Technique/Tool: Windows File Properties
+Objective: See how metadata can be removed from an image and determine what information is still viewable.
+Note: For this case, I will be using the same picture used in the last case.
+
+Step 1 – Removing Image Metadata
+Starting where I left off in case 3, in the details tab of the image properties, I clicked on the “Remove Properties and Personal Information” button. 
+
+ Once in the Remove Properties window, I chose to remove the date taken from the metadata, so I check marked it and clicked ok.
+Now if I go back to the properties of the image the date taken has no date specified.
+
+Findings: I found that the date and time that the image was taken was gone after deleting the metadata from the image properties. The other metadata for the image, such as the size, resolution, and name of the program used, had not been touched either.
+
+& Group Member 2  
+Topic: Locations, Email, Usernames and Domains
+Cases: 5, 6, 7 and 8
+Environment: Ubuntu in VMware Workstation
+Video: 1:35:34 to 3:03:04
+ Folders for four cases:
+ 
+& Case 5: Verify a Landmark 
+Technique: Geolocation
+Objective: Verify that a public photograph shows Toronto City Hall using visible geographical and architectural clues.
+Step 1 — Find a public photograph
+Go to Google Images and search: Toronto City Hall Nathan Phillips Square
+ 
+Step 1: I have selected public Photograph
+Selected Source: https://hoerrschaudt.com/project/nathan-philips-square/
+ Step 2: Identify Visual Clues
+I have identify two distinctive visual clue in the selected photograph :
+•	Clue 1 : Two curved towers of different height.
+•	Clue 2 : A circular, saucer-shaped council chamber between the two towers.
+•	Clue 3 : The CN Tower visible in the background
+
+Step 3 — Verify the location using Google Maps
+  Figure: Google maps verification of Toronto City Hall
+
+Step 4: Document of matching Visual clues
+Visual Clue	Original Photograph	Google Maps
+Two curved towers of different height.	Visible	Visible
+A circular, saucer-shaped council chamber between the two towers.
+	Visible	Visible
+Step 4 — Cross-check the official website
+ 
+The objective of this investigation is to verify the location of a publicly available photograph using visual clues and online mapping tools. Toronto City Hall was selected as the investigation target.
+Google Images, Google Maps and the official City of Toronto website were selected as information sources. The investigation focuses on comparing distinctive architectural features, including the curved towers and the circular council chamber.
+Expected finding: Matching architectural features across independent sources can support the identification of Toronto City Hall at 100 Queen Street West, Toronto.
+Limitation: Visual matching can establish the likely location of the photograph but cannot independently determine its capture date or photographer.
+
+& Case 6: Verify a published contact email
+Technique: Email OSINT
+Organization: Canadian Red Cross
+Objective: To verify whether an email address published organizational email address matches the address on its official website.
+For Cases 6, 7 and 8, I used Canadian Red Cross as organization. This allows me to reuse the same organization throughout my investigation.
+Step 1: Find a public PDF or brocedure
+ 
+Step 2: Verify the email address
+ Finding of case 6 :
+Information	Public Brochure	Official Website
+Organization	Canadian Red Cross	Canadian Red Cross
+Email Address	vrs@redcross.ca	WeCare@redcross.ca
+Phone Number	(204) 982-7330	1-800-418-1111
+Contact Section	Manitoba brochure	Donor Contact Centre
+Email Domain	Redcross.ca	Redcross.ca
+Exact Email match	No	No
+Methodology
+•	Located a publicly available Canadian Red Cross brochure named PDA-1-800-Number.pdf.
+•	Examined the brochure and identified the email address vrs@redcross.ca.
+•	Accessed the official Canadian Red Cross Contact Us page.
+•	Expanded the Donor Contact Centre section and compared the published contact information.
+The public brochure contained the email address vrs@redcross.ca, while the official Donor Contact Centre webpage displayed WeCare@redcross.ca.
+Although both email addresses belong to the same organizational domain, redcross.ca, the complete email addresses did not match. The difference may be because the addresses serve different departments or organizational functions.
+The investigation demonstrated the importance of cross-checking publicly available information before drawing conclusions.
+
+Limitations
+The investigation confirmed that both email addresses were publicly listed by the organization. However, it did not establish whether the original email address was still active or monitored. The exact address from the brochure was not corroborated by the contact section examined.
+This investigation demonstrated how OSINT techniques can be used to compare and verify publicly available organizational contact information. A discrepancy does not necessarily indicate fraudulent activity, and additional verification may be required.
+Case 7: Check a username Match
+Technique: Username OSINT
+Video reference: 2:29:23
+Objective: Determine whether a public social media username belongs to the same organization across different platforms.
+ 
+Step 1: Findings of YouTube
+Information 	Observed Result
+Organisation	Canadian Red Cross
+Platform	YouTube
+Username	@canadianredcross
+Verification badge	Visible
+Subscribers	10.6K
+Videos	1.5K
+Website link	redcross.ca
+Branding	Canadian Red Cross logo
+ 
+ Website Findings:
+Information	Observation
+Organization	Canadian Red Cross
+Official website	www.redcross.ca
+Branding	Red Cross logo
+Social media icons	Facebook, Instagram, LinkedIn, YouTube, TikTok and Bluesky
+Location of icons	Website footer
+Date investigated	November 29, 2026
+During my investigation, I visited the official Canadian Red Cross website and examined the social media icons located in the footer. I identified links to Facebook, Instagram, LinkedIn, YouTube, TikTok and Bluesky.
+The YouTube channel examined earlier displayed the username @canadianredcross, the organization's logo, a verification badge and a link to redcross.ca. These findings provide supporting evidence of an association between the YouTube channel and the Canadian Red Cross.
+The website provides links to multiple social media platforms. These links can be used to verify whether a public social media profile is associated with the organization.
+ 
+ Findings from Instagram
+Information	Observed Result
+Organization	Canadian Red Cross/ Croix-Rouge
+Username	@redcrosscanada
+Platform	Instagram
+Followers	74.1K
+Following	546
+Verification badge	 
+Blue checkmark visible
+Profile logo	Red Cross with .CA
+Website link	www.redcross.ca/monthly-match
+Content	Humanitarian assistance, disaster recovery and first aid awareness
+Comparison between YouTube and InstagramFindings :
+Verification criteria	YouTube	Instagram
+Username	@canadianredcross	@redcrosscanada
+Organization	Canadian Red Cross
+	Canadian Red Cross
+
+Logo	Same	Same
+Verification badge	Yes	Yes
+Website domain	redcross.ca	redcross.ca
+Exact username match	No	No
+Consistent organizational branding	Yes	Yes
+Methodology
+•	Visited the Canadian Red Cross YouTube channel and identified its username, branding and website link.
+•	Examined the official Canadian Red Cross website and located the social media icons in the footer.
+•	Examined the Canadian Red Cross Instagram profile and collected publicly available profile information.
+•	Compared the usernames, organizational logos, verification badges and website links across both platforms.
+The investigation identified two different usernames associated with the Canadian Red Cross. The YouTube channel used @canadianredcross, while the Instagram account used @redcrosscanada.
+The YouTube channel displayed approximately 10.6K subscribers, while the Instagram profile displayed approximately 74.1K followers. Both profiles displayed verification badges, consistent organizational branding and links to the redcross.ca domain.
+The Instagram account also contained content related to humanitarian assistance, disaster recovery and first aid awareness, which was consistent with the organization's public activities.
+Although the usernames were different, the collected evidence strongly supported an association with the same organization.
+
+Limitations
+A username, logo or verification badge alone cannot conclusively establish account ownership. Additional verification through direct links from the organization's official website improves confidence in the findings. Follower counts may also change over time.This investigation demonstrated that organizations may use different usernames across social media platforms. Cross-checking branding, website links and publicly available profile information provides more reliable evidence than username matching alone.
+Date of Investigation: November 29, 2026.
+
+& Case 8: Check Public Domain Registration
+Technique: Domain registration OSINT
+Tool: ICANN Lookup and WHOIS
+Objective: Identify publicly available registration information associated with an organization's domain.
+Step 1: Open ICANN Lookup
+In ubuntu Firefox , Open Firefox 
+https://lookup.icann.org/en
+
+Findings from Wifipedia.org
+Field	Actual findings
+Domain name	wikipedia.org
+Registration date	January 13, 2001
+Expiration date	January 13, 2027
+Last updated	August 12, 2026
+Domain age	Approximately 25 years
+Registry domain ID	Redacted
+Domain extension	.org
+clientDeleteProhibited	Prevents unauthorized or unintended domain deletion while the status is set
+clientTransferProhibited	Restricts domain transfers
+clientUpdateProhibited	Restricts modifications to domain registration information
+Country code	US — United States
+Registrar	Markmonitor Inc.
+IANA ID	292
+Abuse contact phone	+1 208-685-1750
+Registrar website	markmonitor.com
+DNSSEC delegation	Unsigned
+Registration lookup protocol	RDAP
+ 
+ Investigation Target: wikipedia.org
+Methodology
+1.	Accessed the ICANN Lookup website and searched for wikipedia.org.
+2.	Examined the registration dates, registrar information, domain protection statuses and publicly available contact information.
+3.	Executed the WHOIS command in the Ubuntu terminal to retrieve domain registration information.
+4.	Used the tee command to save the WHOIS results in a text file.
+5.	Compared the information obtained from both tools to identify similarities and discrepancies.
+
+Commands Executed
+whois wikipedia.org
+whois wikipedia.org | tee ~/OSINT-Member2/Case-08/whois-results.txt
+Findings
+The investigation revealed that wikipedia.org was registered on January 13, 2001, through MarkMonitor Inc., with an IANA ID of 292. The registration expiration date was January 13, 2027.
+Both tools displayed three domain protection statuses: clientDeleteProhibited, clientTransferProhibited and clientUpdateProhibited. These statuses restrict unwanted deletion, transfer and modification of domain registration information.
+Most registration details obtained from ICANN Lookup and WHOIS were consistent. However, a discrepancy was identified in the registrar abuse contact phone numbers.
+Several registrant details were redacted for privacy purposes. Both tools also reported that the DNSSEC delegation was unsigned.
+
+Limitations
+Some registration information was unavailable because of privacy restrictions. Differences between registration data sources may occur, and the reason for the observed contact number discrepancy was not established. Additionally, the age of a domain alone cannot determine whether a website is trustworthy or secure.
+Ethical Considerations
+The investigation was conducted using publicly available registration information. No unauthorized access, exploitation or interference with the target website was performed.This investigation demonstrated how ICANN Lookup and WHOIS can be used to collect and compare publicly available domain registration information. It also highlighted the importance of cross-verifying information, documenting discrepancies and recognizing privacy limitations in OSINT investigations.
+Date of Investigation: November 29, 2026.
+
+& Group Member 3 
+Case 9, 10 , 11 and 12
+
+& Case 9 Review a Fictional Profile
+Objective  Can the profile’s claimed partnership be corroborated?
+Tools  Word, reverse image search, Toronto Public Library website
+Steps  I made a fictional profile in Word and ran its lamp image through Google Lens. A separate search checked the fictional name against Toronto Public Library’s public website.
+Sources and date checked  Google Lens results (Dreamstime thumbnail). Library-site query: site:tpl.ca "Maple Desk Studio". Checked December 3, 2026.
+Finding  Google Lens showed a visually matching Dreamstime thumbnail lower in the results. The lamp angle, gray background and tabletop matched. The public library-site search did not corroborate the fictional partnership claim.
+Limitation  The matching thumbnail does not establish the original creator or the claimed partnership. A public search may miss unindexed pages.
+Figure 9A  Fictional profile
+ 
+Figure 9B  Reverse image result
+10  Verify an Official Social Account
+Objective  Does Toronto Public Library link to the channel, and does the channel link back?
+Tools  Toronto Public Library website and YouTube
+Steps  I found “TPL on YouTube” in the library’s Online Programs Help Guide, followed the link, and checked the channel header for a link back to the library.
+Sources and date checked  https://tpl.ca/programs-and-classes/online-programs-help-guide/
+https://www.youtube.com/@torontopubliclibrary
+Date checked: December 3, 2026.
+Finding  The library’s website links to its YouTube channel, and the @torontopubliclibrary channel displays a link to torontopubliclibrary.ca. The links in both directions support the channel’s association with Toronto Public Library.
+Limitation  The screenshots show the return link as displayed on the channel. The destination after clicking it was not captured.
+
+Figure 10A  Toronto Public Library’s website links to its YouTube channel
+ 
+
+Figure 10B  The YouTube channel lists torontopubliclibrary.ca
+ 
+11  Cross Check an Announcement
+Objective  Do Cisco’s YouTube video and press release both identify Chuck Robbins as taking part in the 2026 Cisco AI Summit?
+Tools  YouTube and Cisco Investor Relations.
+Steps  I opened the opening remarks video in Cisco’s AI Summit 2026 playlist. I then opened Cisco’s press release for the same summit and compared who was involved.
+Sources and date checked  https://www.youtube.com/watch?v=-1allyNRNG4
+Cisco Investor Relations, January 15, 2026 press release.
+Checked December 3, 2026.
+Cisco press release
+Finding  Cisco’s YouTube video identifies Chuck Robbins as the opening speaker. Cisco’s press release names him as a co-host. Both sources identify him as a participant in the same summit.
+Limitation  Both sources were published by Cisco, so this is a cross-platform check of the company’s own accounts.
+  Cisco YouTube video naming the opening speaker
+ 
+
+ Cisco press release naming the summit hosts
+ 
+12  Compare Archived Web Pages
+Objective  What changed between two snapshots of the same public page?
+Tools  Wayback Machine
+Steps  I compared two Wayback Machine captures of the Toronto Public Library homepage: January 3, 2018 and February 7, 2022.
+Sources and date checked  2018 capture calendar: https://web.archive.org/web/20180101000000*/www.torontopubliclibrary.ca
+2022 capture: https://web.archive.org/web/20220207165147/https://www.torontopubliclibrary.ca/
+Checked December 3, 2026.
+Finding  The 2018 capture shows a “Find Your Way” section with grouped text links such as Downloads & eBooks and Job & Career Help. The 2022 capture shows a “Your library online” carousel with cards for programs and services, including Black History Month and Digital Access Card.
+Limitation  Wayback briefly showed a temporary outage, and some images in the 2022 capture did not load. The comparison uses the visible text and layout. The captures do not establish the exact date of the change.
+
+ Toronto Public Library homepage captured January 3, 2018
+ Toronto Public Library homepage captured February 7, 2022
+
