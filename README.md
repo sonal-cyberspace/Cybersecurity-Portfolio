@@ -13,20 +13,21 @@ I am a postgraduate Cybersecurity student at George Brown College with a Bachelo
  # Technical Skills
 
 - SIEM and Log Analysis: Splunk, Wazuh, Sumo Logic
-- Vulnerability Assessment: Nuclei, Nessus
+- Vulnerability Assessment: Nuclei, Nessus, OpenVas, Security Onion
 - Network Security: Nmap, Wireshark
-- Operating Systems: Windows, Ubuntu, Kali Linux
+- Operating Systems: Windows, Ubuntu, Kali Linux, Red Hat, Metasploitable 
 - Virtualization: VMware Workstation, VirtualBox
 
 # Programming: C++,Java, PHP
 
 #  Cybersecurity Projects
 
-- Network Environment Setup and Vulnerability Assessment
--  Configured a virtual cybersecurity lab environment.
-- Conducted vulnerability assessments using Nuclei.
-- Analyzed security findings and developed remediation recommendations.
-- OSSEC host-based security assessment planned.
+# Academic Project – Network Vulnerability Assessment and Intrusion Detection
+- George Brown Polytechnic | December 2026
+- Conducted network vulnerability assessments using Nuclei on Linux systems, identifying security misconfigurations, weak SSH algorithms, outdated software and exposed services.
+- Deployed Wazuh (OSSEC-based SIEM) for Linux and Windows 11 endpoint monitoring, performed CVE analysis and evaluated 482 security configuration checks against CIS Benchmarks.
+- Deployed Greenbone / OpenVAS and Security Onion with Red Hat. Security Onion alerts matched the scan window.
+- Collaborated on a multi-topology cybersecurity project involving Nmap, Suricata, OpenVAS and Security Onion, analyzing security findings and developing risk-based remediation and system hardening recommendations.
 
 #  Wazuh Security Monitoring
 - Configured Wazuh server and agent.
